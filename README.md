@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/nouman642/myleetcode/tree/master/0009-palindrome-number) |
 | [0412-fizz-buzz](https://github.com/nouman642/myleetcode/tree/master/0412-fizz-buzz) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nouman642/myleetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/nouman642/myleetcode/tree/master/1486-xor-operation-in-an-array) |
