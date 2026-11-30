@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/nouman642/myleetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/nouman642/myleetcode/tree/master/0217-contains-duplicate) |
 | [1512-number-of-good-pairs](https://github.com/nouman642/myleetcode/tree/master/1512-number-of-good-pairs) |
+| [2349-design-a-number-container-system](https://github.com/nouman642/myleetcode/tree/master/2349-design-a-number-container-system) |
 ## Math
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/nouman642/myleetcode/tree/master/1603-design-parking-system) |
+| [2349-design-a-number-container-system](https://github.com/nouman642/myleetcode/tree/master/2349-design-a-number-container-system) |
 ## Simulation
 |  |
 | ------- |
@@ -104,4 +106,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/nouman642/myleetcode/tree/master/0075-sort-colors) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2349-design-a-number-container-system](https://github.com/nouman642/myleetcode/tree/master/2349-design-a-number-container-system) |
+## Ordered Set
+|  |
+| ------- |
+| [2349-design-a-number-container-system](https://github.com/nouman642/myleetcode/tree/master/2349-design-a-number-container-system) |
 <!---LeetCode Topics End-->
